@@ -1,6 +1,6 @@
 # Vicuna Signal Bridge Plugin
 
-Talk to any [Vicuna](https://github.com/anslwy/vicuna) Work session from **Signal** using [`signal-cli`](https://github.com/AsamK/signal-cli) in JSON-RPC daemon mode.
+Talk to any [Vicuna](https://github.com/vicuna-app/vicuna) Work session from **Signal** using [`signal-cli`](https://github.com/AsamK/signal-cli) in JSON-RPC daemon mode.
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@ None. On first use the plugin downloads a pinned, checksum-verified signal-cli 0
 
 ## Setup
 
-Requires Vicuna v0.0.72 or newer (v0.0.69–v0.0.71 work, but you paste the CAPTCHA link by hand). Install this plugin in Vicuna (**Settings → Plugins → Install from GitHub**: `anslwy/vicuna-plugin-signal`), open a Work session and click the **Signal** bridge icon. Then pick one of two setups:
+Requires Vicuna v0.0.72 or newer (v0.0.69–v0.0.71 work, but you paste the CAPTCHA link by hand). Install this plugin in Vicuna (**Settings → Plugins → Install from GitHub**: `vicuna-app/vicuna-plugin-signal`), open a Work session and click the **Signal** bridge icon. Then pick one of two setups:
 
 ### A. Separate Vicuna number (recommended)
 
